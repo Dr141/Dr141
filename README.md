@@ -34,7 +34,7 @@ Sou **Engenheiro de Computação** com sólida base em desenvolvimento de softwa
 | 📦 [**Pedidos**](https://github.com/Dr141/Pedidos) | Web API para cadastro de pedidos e produtos, com testes de unidade dos controllers. | .NET 8 · EF Core · SQL Server · AutoMapper · xUnit · Moq |
 | 🔐 [**Biblioteca.Autenticacao**](https://github.com/Dr141/Biblioteca.Autenticacao) | Biblioteca reutilizável de autenticação e autorização em DDD/TDD (cadastro, login JWT, permissões, troca de senha e política de horário comercial), distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · ASP.NET Identity · JWT · EF Core · PostgreSQL · MSTest · Moq · NuGet |
 | 🪪 [**ValidaDocumento**](https://github.com/Dr141/ValidaDocumento) | Biblioteca para validação, formatação e remoção de máscara de CPF e CNPJ. | .NET 9 · NUnit |
-| 📍 [**MeuEndereco**](https://github.com/Dr141/MeuEndereco) | Biblioteca para consulta de endereço por CEP e formatação no padrão brasileiro. | .NET 8 · NUnit |
+| 📍 [**MeuEndereco**](https://github.com/Dr141/MeuEndereco) | Biblioteca reutilizável em DDD/TDD para validação, formatação e consulta de endereços por CEP via ViaCEP, distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · ViaCEP · NUnit · NuGet |
 | 🎬 [**primevideo-auto-skip**](https://github.com/Dr141/primevideo-auto-skip) | Extensão para Chrome/Edge que pula aberturas, resumos e anúncios no Prime Video e avança episódios automaticamente. | JavaScript · Manifest V3 · GitHub Actions |
 | 📺 [**disneyplus-continuous-fullscreen**](https://github.com/Dr141/disneyplus-continuous-fullscreen) | Extensão para Chrome que mantém a tela cheia ao trocar de episódio no Disney+. | JavaScript · Manifest V3 |
 
