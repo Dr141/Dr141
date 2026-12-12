@@ -2,10 +2,10 @@
 
 # Olá, eu sou o Rhemerson Monteiro 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2563EB&center=true&vcenter=true&width=550&lines=Engenheiro+de+Computa%C3%A7%C3%A3o;Desenvolvedor+Backend+.NET+%2F+C%23;Foco+em+Clean+Code%2C+Arquitetura+%26+Qualidade;Criador+de+Automa%C3%A7%C3%B5es+e+Solu%C3%A7%C3%B5es+Web)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2563EB&center=true&vcenter=true&width=580&lines=Engenheiro+de+Computa%C3%A7%C3%A3o;Desenvolvedor+.NET+%2F+C%23+Full-Stack+%26+Mobile;DDD%2C+Clean+Architecture%2C+TDD+%26+Qualidade;APIs%2C+Web%2C+Android+Nativo+%26+Automa%C3%A7%C3%B5es)](https://git.io/typing-svg)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Goi%C3%A2nia--GO%2C%20Brasil-2ea44f?style=flat-square&logo=google-maps&logoColor=white" alt="Localização" />
+  <img src="https://img.shields.io/badge/Localiza%C3%A7%C3%A3o-Goi%C3%A2nia--GO%2C%20Brasil-2ea44f?style=flat-square&logo=googlemaps&logoColor=white" alt="Localização" />
   <img src="https://img.shields.io/badge/Forma%C3%A7%C3%A3o-Engenharia%20de%20Computa%C3%A7%C3%A3o-007ACC?style=flat-square&logo=academia&logoColor=white" alt="Formação" />
 </p>
 
@@ -15,13 +15,14 @@
 
 ### 👨‍💻 Sobre Mim
 
-Sou **Engenheiro de Computação** com sólida base em desenvolvimento de software e foco em arquiteturas escaláveis, resilientes e de fácil manutenção. Minha atuação é fortemente concentrada no ecossistema **.NET (C#)** para desenvolvimento de APIs corporativas, bibliotecas reutilizáveis e microsserviços, aliando boas práticas de engenharia de software a testes automatizados contínuos.
+Sou **Engenheiro de Computação** com foco no desenvolvimento de sistemas escaláveis, resilientes e bem testados. Minha atuação tem base sólida no ecossistema **.NET 10 (C#)** — construindo Web APIs, aplicações full-stack e bibliotecas reutilizáveis distribuídas via **NuGet (GitHub Packages)** — além do desenvolvimento **Web moderno (Angular e React)**, **Mobile (Android nativo com Kotlin e multiplataforma com Ionic/Capacitor)** e **extensões para navegador**.
 
 - 🎓 Graduado em **Engenharia de Computação**.
-- ⚙️ Ampla vivência no desenvolvimento de **Web APIs RESTful** com **ASP.NET Core**, arquitetura em camadas, **Entity Framework Core** e persistência relacional (**PostgreSQL** e **SQL Server**).
-- 🔐 Experiência com autenticação e autorização usando **ASP.NET Identity** e **JWT** (roles e claims).
-- 🧪 Foco em **Qualidade de Software**, **Clean Code**, **SOLID** e testes automatizados (**xUnit**, **NUnit**, **MSTest**, **Moq** e **Cypress** para E2E).
-- 💡 Entusiasta da criação de ferramentas utilitárias, automações de rotinas e **extensões para navegador** (Chrome/Edge – Manifest V3).
+- ⚙️ Desenvolvimento backend com **.NET 10 / ASP.NET Core**, **DDD (Domain-Driven Design)**, **Clean Architecture**, **Entity Framework Core**, cache distribuído com **Redis** e persistência relacional com **PostgreSQL**.
+- 📱 Desenvolvimento frontend e mobile com **Angular**, **React**, **TypeScript**, **Tailwind CSS**, **Ionic / Capacitor** e **Android nativo** (**Kotlin**, **Jetpack Compose**, **MVVM / UDF**, **Coroutines & Flow**, **Hilt** e **Room**).
+- 🔐 Segurança, autenticação e autorização com **ASP.NET Core Identity**, **JWT** (roles, claims e políticas customizadas), **Google OAuth 2.0**, criptografia **AES-256-GCM (Android Keystore)** e **autenticação biométrica**.
+- 🧪 Foco em **Qualidade de Software**, **Clean Code**, **SOLID**, **TDD** e testes automatizados (**xUnit**, **NUnit**, **MSTest**, **Moq**, **NSubstitute**, **FluentAssertions** e **Cypress** para E2E), aliados a **Docker** e **CI/CD com GitHub Actions**.
+- 💡 Criador de **pacotes NuGet reutilizáveis**, ferramentas de rede local (**SMB/SFTP**, **Wake-on-LAN**) e **extensões para navegador** (Chrome/Edge – **Manifest V3**).
 
 ---
 
@@ -29,24 +30,21 @@ Sou **Engenheiro de Computação** com sólida base em desenvolvimento de softwa
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
-| 🏥 [**Consultorio**](https://github.com/Dr141/Consultorio) | Sistema de gerenciamento de consultório médico: pacientes, médicos, consultas e exames, com autenticação e documentação OpenAPI. | .NET 9 · ASP.NET Core · Identity + JWT · EF Core · PostgreSQL · Angular 18 · Ionic 8 · Docker |
-| 🛒 [**eShopping**](https://github.com/Dr141/eShopping) | API para controle de estoque, clientes, categorias, produtos e vendas em DDD/TDD, integrada aos pacotes `Biblioteca.Autenticacao`, `ValidaDocumento` e `MeuEndereco`. | .NET 10 · DDD · TDD · ASP.NET Core · EF Core · PostgreSQL · NUnit · NuGet |
-| 📦 [**Pedidos**](https://github.com/Dr141/Pedidos) | Web API para cadastro, gerenciamento e pagamento de pedidos e produtos em DDD/TDD, integrada aos pacotes `Biblioteca.Autenticacao`, `ValidaDocumento` e `MeuEndereco`. | .NET 10 · DDD · TDD · EF Core · PostgreSQL · xUnit · NuGet |
-| 🔐 [**Biblioteca.Autenticacao**](https://github.com/Dr141/Biblioteca.Autenticacao) | Biblioteca reutilizável de autenticação e autorização em DDD/TDD (cadastro, login JWT, permissões, troca de senha e política de horário comercial), distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · ASP.NET Identity · JWT · EF Core · PostgreSQL · MSTest · Moq · NuGet |
-| 🪪 [**ValidaDocumento**](https://github.com/Dr141/ValidaDocumento) | Biblioteca reutilizável em DDD/TDD para validação, formatação e manipulação de documentos brasileiros (CPF e CNPJ), distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · NUnit · NuGet |
-| 📍 [**MeuEndereco**](https://github.com/Dr141/MeuEndereco) | Biblioteca reutilizável em DDD/TDD para validação, formatação e consulta de endereços por CEP via ViaCEP, distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · ViaCEP · NUnit · NuGet |
-| 🎬 [**primevideo-auto-skip**](https://github.com/Dr141/primevideo-auto-skip) | Extensão para Chrome/Edge que pula aberturas, resumos e anúncios no Prime Video e avança episódios automaticamente. | JavaScript · Manifest V3 · GitHub Actions |
-| 📺 [**disneyplus-continuous-fullscreen**](https://github.com/Dr141/disneyplus-continuous-fullscreen) | Extensão para Chrome que mantém a tela cheia ao trocar de episódio no Disney+. | JavaScript · Manifest V3 |
+| 🏥 [**Consultorio**](https://github.com/Dr141/Consultorio) | Sistema completo de gestão clínica em DDD/TDD (pacientes, corpo clínico, agenda, consultas, exames e prontuário imutável com auditoria LGPD), cache distribuído e app web/mobile. | .NET 10 · DDD · TDD · ASP.NET Core · Identity + JWT · EF Core · PostgreSQL · Redis · Angular 22 · Ionic 9 · Capacitor · xUnit · Cypress · Docker · GitHub Actions |
+| ⌨️ [**Digitacao**](https://github.com/Dr141/Digitacao) | Plataforma web interativa e acessível (*Dedos no Teclado*) para ensino de digitação ABNT2 com guia visual das mãos em SVG, 9 níveis, narração por voz (`pt-BR`), mapa de calor e certificado em PDF. | .NET 10 · ASP.NET Core · React 19 · TypeScript · Tailwind CSS · EF Core · PostgreSQL · Redis · JWT + Google OAuth · xUnit · Docker |
+| 📡 [**SonarFiles**](https://github.com/Dr141/SonarFiles) | Gerenciador de arquivos de rede local (SMB v2/v3 e SFTP) para Android nativo com scanner estilo radar, streaming de mídia sob demanda, Wake-on-LAN, transferências em background e cofre biométrico. | Kotlin · Android · Jetpack Compose (Material 3) · Clean Architecture + MVVM · Coroutines & Flow · Hilt · Room · SMBJ / SSHJ · Keystore + Biometria · Media3 · GitHub Actions |
+| 🛒 [**eShopping**](https://github.com/Dr141/eShopping) | API RESTful para controle de estoque, clientes, categorias, produtos e vendas em DDD/TDD, integrada aos pacotes `Biblioteca.Autenticacao`, `ValidaDocumento` e `MeuEndereco`. | .NET 10 · DDD · TDD · ASP.NET Core · EF Core · PostgreSQL · NUnit · NuGet · GitHub Actions |
+| 📦 [**Pedidos**](https://github.com/Dr141/Pedidos) | Web API para cadastro, gerenciamento e pagamento de pedidos e produtos em DDD/TDD, integrada aos pacotes `Biblioteca.Autenticacao`, `ValidaDocumento` e `MeuEndereco`. | .NET 10 · DDD · TDD · ASP.NET Core · EF Core · PostgreSQL · xUnit · NuGet · GitHub Actions |
+| 🔐 [**Biblioteca.Autenticacao**](https://github.com/Dr141/Biblioteca.Autenticacao) | Biblioteca reutilizável de autenticação e autorização em DDD/TDD (cadastro, login JWT, roles/claims, troca de senha e política de horário comercial), distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · ASP.NET Identity · JWT · EF Core · PostgreSQL · MSTest · Moq · NuGet · GitHub Actions |
+| 🪪 [**ValidaDocumento**](https://github.com/Dr141/ValidaDocumento) | Biblioteca reutilizável em DDD/TDD para validação, formatação e manipulação de documentos brasileiros (CPF e CNPJ), distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · NUnit · NuGet · GitHub Actions |
+| 📍 [**MeuEndereco**](https://github.com/Dr141/MeuEndereco) | Biblioteca reutilizável em DDD/TDD para validação, formatação e consulta de endereços por CEP via ViaCEP, distribuída via NuGet (GitHub Packages). | .NET 10 · DDD · TDD · ViaCEP · NUnit · NuGet · GitHub Actions |
+| 🎬 [**primevideo-auto-skip**](https://github.com/Dr141/primevideo-auto-skip) | Extensão para Chrome/Edge que pula aberturas, resumos e anúncios no Prime Video, oculta o cursor inativo e avança episódios automaticamente. | JavaScript · HTML/CSS · Manifest V3 · GitHub Actions |
+| 📺 [**disneyplus-continuous-fullscreen**](https://github.com/Dr141/disneyplus-continuous-fullscreen) | Extensão para Chrome que mantém a tela cheia contínua entre episódios no Disney+, pula aberturas/resumos e adiciona atalhos de reprodução. | JavaScript · HTML/CSS · Manifest V3 · GitHub Actions |
 
 <details>
 <summary><b>Outros projetos</b></summary>
 
-- 🧾 [**ConsultarSelosPA**](https://github.com/Dr141/ConsultarSelosPA) – Aplicação para consulta de selos (individual ou em lote via CSV) com exportação do resultado.
-- 🌐 [**NetWorkingInfo**](https://github.com/Dr141/NetWorkingInfo) – Aplicação console para escanear a rede local.
-- 📝 [**E-log**](https://github.com/Dr141/E-log) – Biblioteca para geração de logs e arquivos CSV.
-- 🧪 [**EstudoTesteUnidade**](https://github.com/Dr141/EstudoTesteUnidade) – Estudos de testes de unidade em C#.
-- 🌲 [**Cypress_pagina_mercadolivre**](https://github.com/Dr141/Cypress_pagina_mercadolivre) – Testes E2E com Cypress.
-- 🟢 [**Api_REST_NodeJs**](https://github.com/Dr141/Api_REST_NodeJs) – API REST com Node.js e TypeScript.
+- 🟢 [**Api_REST_NodeJs**](https://github.com/Dr141/Api_REST_NodeJs) – Microsserviço / API REST com Node.js, Express e TypeScript.
 
 </details>
 
@@ -56,40 +54,51 @@ Sou **Engenheiro de Computação** com sólida base em desenvolvimento de softwa
 
 #### **Linguagens**
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB2aWV3Qm94PSIwIDAgMTI4IDEyOCI%2BPHBhdGggZD0iTTExNy41IDMzLjVsLjMtLjJjLS42LTEuMS0xLjUtMi4xLTIuNC0yLjZMNjcuMSAyLjljLS44LS41LTEuOS0uNy0zLjEtLjctMS4yIDAtMi4zLjMtMy4xLjdsLTQ4IDI3LjljLTEuNyAxLTIuOSAzLjUtMi45IDUuNHY1NS43YzAgMS4xLjIgMi4zLjkgMy40bC0uMi4xYy41LjggMS4yIDEuNSAxLjkgMS45bDQ4LjIgMjcuOWMuOC41IDEuOS43IDMuMS43IDEuMiAwIDIuMy0uMyAzLjEtLjdsNDgtMjcuOWMxLjctMSAyLjktMy41IDIuOS01LjRWMzYuMWMuMS0uOCAwLTEuNy0uNC0yLjZ6bS01My41IDcwYy0yMS44IDAtMzkuNS0xNy43LTM5LjUtMzkuNVM0Mi4yIDI0LjUgNjQgMjQuNWMxNC43IDAgMjcuNSA4LjEgMzQuMyAyMGwtMTMgNy41QzgxLjEgNDQuNSA3My4xIDM5LjUgNjQgMzkuNWMtMTMuNSAwLTI0LjUgMTEtMjQuNSAyNC41czExIDI0LjUgMjQuNSAyNC41YzkuMSAwIDE3LjEtNSAyMS4zLTEyLjRsMTIuOSA3LjZjLTYuOCAxMS44LTE5LjYgMTkuOC0zNC4yIDE5Ljh6TTExNSA2MmgtMy4ybC0uOSA0aDQuMXY1aC01bC0xLjIgNmgtNC45bDEuMi02aC0zLjhsLTEuMiA2aC00LjhsMS4yLTZIOTR2LTVoMy41bC45LTRIOTR2LTVoNS4zbDEuMi02aDQuOWwtMS4yIDZoMy44bDEuMi02aDQuOGwtMS4yIDZoMi4ydjV6bS0xMi43IDRoMy44bC45LTRoLTMuOHoiIC8%2BPC9zdmc%2B&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-005C84?style=for-the-badge&logo=postgresql&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
 ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
 
 #### **Backend & Frameworks**
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![JWT](https://img.shields.io/badge/Identity_%2B_JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![NuGet](https://img.shields.io/badge/NuGet-004880?style=for-the-badge&logo=nuget&logoColor=white)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
-#### **Frontend & Web**
+#### **Frontend, Mobile & Web**
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Chrome Extensions](https://img.shields.io/badge/Chrome_Extensions-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
 
-#### **Bancos de Dados & Persistência**
+#### **Bancos de Dados, Cache & Persistência**
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxlbGxpcHNlIGN4PSIxMiIgY3k9IjUiIHJ4PSI4IiByeT0iMyIvPjxwYXRoIGQ9Ik00IDd2NGMwIDEuNjYgMy41OCAzIDggM3M4LTEuMzQgOC0zVjdjMCAxLjY2LTMuNTggMy04IDNTNCA4LjY2IDQgN3ptMCA2djRjMCAxLjY2IDMuNTggMyA4IDNzOC0xLjM0IDgtM3YtNGMwIDEuNjYtMy41OCAzLTggM3MtOC0xLjM0LTgtM3oiLz48L3N2Zz4%3D&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![SQLite / Room](https://img.shields.io/badge/Room_%2F_SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 #### **Testes & Qualidade**
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![NUnit](https://img.shields.io/badge/NUnit-22A34A?style=for-the-badge&logo=dotnet&logoColor=white)
 ![MSTest](https://img.shields.io/badge/MSTest-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Moq](https://img.shields.io/badge/Moq-239120?style=for-the-badge&logo=dotnet&logoColor=white)
+![NSubstitute](https://img.shields.io/badge/NSubstitute-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
 
 #### **DevOps & Ferramentas**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![GitHub Packages](https://img.shields.io/badge/GitHub_Packages-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
